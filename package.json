@@ -1,0 +1,11 @@
+{
+  "name": "onepage-business-template",
+  "version": "1.0.0",
+  "description": "A clean, reusable one-page website template for agencies, freelancers, startups, and service brands.",
+  "main": "index.js",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "test": "echo \"No automated tests configured\""
+  },
+  "private": true
+}
